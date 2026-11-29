@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3582-generate-tag-for-video-caption](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3582-generate-tag-for-video-caption) |
 | [3794-reverse-string-prefix](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3794-reverse-string-prefix) |
 | [3813-vowel-consonant-score](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3813-vowel-consonant-score) |
+| [3931-check-adjacent-digit-differences](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3931-check-adjacent-digit-differences) |
 | [4030-check-ascii-palindromic](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/4030-check-ascii-palindromic) |
 ## Stack
 |  |
