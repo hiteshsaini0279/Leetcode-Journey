@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0658-find-k-closest-elements) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0733-flood-fill](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0733-flood-fill) |
+| [0804-unique-morse-code-words](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0804-unique-morse-code-words) |
 | [0812-largest-triangle-area](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0896-monotonic-array) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0647-palindromic-substrings) |
 | [0648-replace-words](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0648-replace-words) |
 | [0796-rotate-string](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0796-rotate-string) |
+| [0804-unique-morse-code-words](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0804-unique-morse-code-words) |
 | [0824-goat-latin](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0824-goat-latin) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0645-set-mismatch](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0648-replace-words) |
+| [0804-unique-morse-code-words](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0804-unique-morse-code-words) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1122-relative-sort-array](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/1122-relative-sort-array) |
