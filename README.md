@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0260-single-number-iii](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0260-single-number-iii) |
 | [0300-longest-increasing-subsequence](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0312-burst-balloons) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0165-compare-version-numbers](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0165-compare-version-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0633-sum-of-square-numbers) |
 | [0647-palindromic-substrings](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/0647-palindromic-substrings) |
