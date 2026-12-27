@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3813-vowel-consonant-score](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3813-vowel-consonant-score) |
 | [3842-toggle-light-bulbs](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3908-valid-digit-number) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3794-reverse-string-prefix) |
 | [3813-vowel-consonant-score](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3813-vowel-consonant-score) |
 | [3884-first-matching-character-from-both-ends](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/3931-check-adjacent-digit-differences) |
 | [4030-check-ascii-palindromic](https://github.com/hiteshsaini0279/Leetcode-Journey/tree/master/4030-check-ascii-palindromic) |
 ## Stack
